@@ -1,3 +1,4 @@
+```
 table Users {
   id integer [pk]
   firstName string
@@ -44,4 +45,5 @@ table user_workspaces {
   workspace_id integer [ref: > Workspaces.id]
   user_id integer [ref: > Users.id]
 }
+```
 
