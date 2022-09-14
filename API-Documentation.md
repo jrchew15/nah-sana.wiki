@@ -458,7 +458,7 @@ Returns all the projects by workspace id
 ### Add a User to a Workspace
 * Request
   * Method: POST
-  * URL: api/projects/:projectId/tasks
+  * URL: api/workspaces/:workspaceId
   * Body:
 
   ```json
