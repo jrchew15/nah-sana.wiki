@@ -155,9 +155,9 @@ Body:
 
 
 ## Tasks
-## Get all tasks 
+## Get all tasks of current user
 
-Returns all the tasks 
+Returns all the tasks
 * Request
   * Method: GET
   * URL: api/tasks
@@ -171,7 +171,101 @@ Returns all the tasks
     ```json
       {
         "tasks": {
-            "taskId": {
+            "1": {
+                "id": 1,
+                "user_id": 1,
+                "project_id": 1,
+                "name": "do this",
+                "due_date": "09/17/2022",
+                "description": "Do the thing",
+                "complete": false
+            },
+            "2": {
+                "id": 2,
+                "user_id": 2,
+                "project_id": 1,
+                "name": "do this",
+                "due_date": "09/17/2022",
+                "description": "Do Landuary",
+                "complete": false
+            }
+        }
+    }
+    ```
+
+
+### Get all tasks by a Project's id
+
+Returns all the tasks that belong to a project specified by id.
+
+* Request
+  * Method: GET
+  * URL: /api/projects/:projectId/tasks
+  * Body: none
+
+* Successful Response
+  * Status Code: 200
+  * Headers:
+    * Content-Type: application/json
+  * Body:
+
+    ```json
+    {
+      "tasks": {
+        "1": {
+                "id": 1,
+                "user_id": 1,
+                "project_id": 1,
+                "name": "do this",
+                "due_date": "09/17/2022",
+                "description": "Do the thing",
+                "complete": false
+            },
+        "2": {
+                "id": 2,
+                "user_id": 2,
+                "project_id": 1,
+                "name": "do this",
+                "due_date": "09/17/2022",
+                "description": "Do Landuary",
+                "complete": false
+            }
+      }
+    }
+    ```
+
+* Error response: Couldn't find a Project with the specified id
+  * Status Code: 404
+  * Headers:
+    * Content-Type: application/json
+  * Body:
+
+    ```json
+    {
+      "message": "Project couldn't be found",
+      "statusCode": 404
+    }
+    ```
+
+### Get all tasks by a user's id who is in the same workspace as current user
+
+Returns all the tasks that belong to a user specified by id.
+
+* Request
+  * Method: GET
+  * URL: /api/users/:userId/tasks
+  * Body: none
+
+* Successful Response
+  * Status Code: 200
+  * Headers:
+    * Content-Type: application/json
+  * Body:
+
+    ```json
+    {
+      "tasks": {
+        "1": {
                 "id": 1,
                 "user_id": 1,
                 "project_id": 1,
@@ -179,9 +273,23 @@ Returns all the tasks
                 "description": "Do the thing",
                 "complete": false
             }
-        }
+      }
     }
     ```
+
+* Error response: Couldn't find a user with the specified id
+  * Status Code: 404
+  * Headers:
+    * Content-Type: application/json
+  * Body:
+
+    ```json
+    {
+      "message": "User couldn't be found",
+      "statusCode": 404
+    }
+    ```
+
 
 ## Create a task
 
@@ -257,7 +365,7 @@ Updates information of a task by task id
 
 ## Workspace
 ## Get Workspace info
-Returns a workspace by workspace its id
+Returns all the projects by workspace id
 * Require Authentication: true
 * Request
   * Method: GET
