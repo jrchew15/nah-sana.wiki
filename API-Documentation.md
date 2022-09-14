@@ -250,8 +250,7 @@ Returns all the tasks
 
     ```json
       {
-        "tasks": {
-            "1": {
+         {
                 "id": 1,
                 "user_id": 1,
                 "project_id": 1,
@@ -260,7 +259,7 @@ Returns all the tasks
                 "description": "Do the thing",
                 "complete": false
             },
-            "2": {
+            {
                 "id": 2,
                 "user_id": 2,
                 "project_id": 1,
@@ -269,7 +268,6 @@ Returns all the tasks
                 "description": "Do Landuary",
                 "complete": false
             }
-        }
     }
     ```
 
