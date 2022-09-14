@@ -122,6 +122,35 @@ Body:
   "statusCode": 404
 }
 ```
+## Deletes an existing project
+* Require Authentication: true
+* Request
+  * Method: DELETE
+  * URL: api/projects/:projectId
+  * Body: none
+* Successful Response
+  * Status Code: 200
+  * Headers:
+    * Content-Type: application/json
+  * Body:
+  ```json
+  {
+    "message": "Successfully deleted",
+    "statusCode": 200
+  }
+  ```
+* Error response: Couldn't find a Project with the specified id
+  * Status Code: 404
+  * Headers:
+    * Content-Type: application/json
+  * Body:
+
+    ```json
+    {
+      "message": "Project couldn't be found",
+      "statusCode": 404
+    }
+    ```
 
 
 
