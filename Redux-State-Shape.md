@@ -36,7 +36,7 @@
         /*this workspace's users info*/
     },
     "tasks": {
-        "task_id": {
+        "id": {
             "id": 1,
             "user_id": 1,
             "project_id": 1,
