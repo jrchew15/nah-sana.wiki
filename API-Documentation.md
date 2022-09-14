@@ -466,7 +466,18 @@ Returns all the projects by workspace id
       "email": "invited_use1@aa.io"
     }
   ```
+* Successful Response
+  * Status Code: 200
+  * Headers:
+    * Content-Type: application/json
+  * Body:
 
+    ```json
+    {
+      "message": "Successfully send invitation email",
+      "statusCode": 200
+    }
+    ```
 ## Remove a user from a workspace
 
 Removes a user from a workspace by workspace id and user id
