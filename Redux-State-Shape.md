@@ -1,7 +1,22 @@
 ```
 {
     "session": {
-        "currentUser": { /*user info*/},
+         "currentUser": {
+            "id": "integer",
+            "firstName": "string",
+            "lastName": "string",
+            "role": "string",
+            "email": "string",
+            "image": "string",
+            "pronouns": "string",
+            "department": "string",
+            "Workspaces": {
+                "id": {
+                    "id": "integer",
+                    "name": "string"
+                }
+            }
+        }
     },
     "workspace": {
         /*current workspace info*/
@@ -17,16 +32,7 @@
         }
     },
     "users": {
-        1: {
-            id: "1",
-            firstName: "Demo",
-            lastName: "User",
-            email: "demouser@aa.io",
-            role: "lead",
-            image: "sample.html",
-            pronouns: "she/her/hers",
-            department: "RD"
-        }
+        /*this workspace's users info*/
     },
     "tasks": {
         "taskId": {
