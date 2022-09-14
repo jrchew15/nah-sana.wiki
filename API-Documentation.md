@@ -155,7 +155,8 @@ Body:
 
 
 ## Tasks
-## Get all tasks of current user
+
+### Get all tasks of current user
 
 Returns all the tasks
 * Request
