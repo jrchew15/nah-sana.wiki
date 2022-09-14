@@ -21,15 +21,16 @@ Returns all the projects by workspace id
           "id":{
             "id": 1,
             "workspace_id":1,
-            "name": "Projects",
-            "status": {},
-            "due_date": {},
-            "description": {},
-            "icon": {}
+            "name": "nah-sana",
+            "status": "On Track",
+            "due_date": "2022-09-26",
+            "description": "Create the best application ever, nah-sana!",
+            "icon": "icon url"
           }
         }
     }
     ```
+
 
 ### Get details of a project from an id
 
@@ -50,29 +51,29 @@ Returns the details of a project specified by its id
         "projects": {
          "id":{
             "workspace_id":1,
-            "name": "Projects",
-            "status": {},
-            "due_date": {},
-            "description": {},
-            "icon": {}
+            "name": "nah-sana",
+            "status": "On Track",
+            "due_date": "2022-09-26",
+            "description": "Create the best application ever, nah-sana!",
+            "icon": "icon url"
         }
         }
     }
     ```
-* Error response: Couldn't find a Spot with the specified id
+* Error response: Couldn't find a Project with the specified id
 
 * Status Code: 404
 
-Headers:
+    * Headers:
 
-Content-Type: application/json
-Body:
-```json
-{
-  "message": "Spot couldn't be found",
-  "statusCode": 404
-}
-```
+    * Content-Type: application/json
+    * Body:
+      ```json
+      {
+        "message": "Project couldn't be found",
+        "statusCode": 404
+      }
+      ```
 
 ### Create a Project
 
@@ -81,13 +82,17 @@ Creates and returns a new project
 * Request
   * Method: POST
   * URL: api/projects
+  * Headers: 
+    * Content-Type: application/json
   * Body: 
   ```json
-            "name": "Projects",
-            "status": null,
-            "due_date": {},
-            "description": {},
-            "icon": {}
+    {
+      "name": "Projects",
+      "status": null,
+      "due_date": {},
+      "description": {},
+      "icon": {}
+    }
   ```
 * Successful Response
   * Status Code: 201
@@ -108,20 +113,95 @@ Creates and returns a new project
         }
     }
     ```
-* Error response: Couldn't find a Spot with the specified id
+* Error response: Body validation error
+
+  * Status Code: 400
+
+  * Headers:
+    * Content-Type: application/json
+  * Body:
+    ```json
+    {
+      "message": "Validation Error",
+      "statusCode": 400,
+      "errors": {
+        "name": "Name is required",
+        "due_date": "Date is not valid",
+        "description": "Description must be less than 500 characters"
+      }
+    }
+    ```
+
+### Edit an existing project
+Updates and returns an existing project
+* Require Authentication: true
+* Request
+  * Method: PUT
+  * URL: /api/projects/:projectId
+  * Headers: 
+    * Content-Type: application/json
+  * Body: 
+    ```json
+    {
+      "name": "nah-sana - UPDATED",
+      "status": "On Hold",
+      "due_date": "2022-09-26",
+      "description": "Create the best application ever, nah-sana! UPDATED",
+      "icon": "icon url"
+    }
+    ```
+* Successful Response
+  * Status Code: 200
+  * Headers:
+    * Content-Type: application/json
+  * Body: 
+    ```json
+        {
+         "1":{
+            "id": 1,
+            "workspace_id":1,
+            "name": "nah-sana - UPDATED",
+            "status": "On Hold",
+            "due_date": "2022-09-26",
+            "description": "Create the best application ever, nah-sana! UPDATED",
+            "icon": "icon url"
+          }
+        }
+    ```
+* Error response: Body validation error
+
+  * Status Code: 400
+
+  * Headers:
+    * Content-Type: application/json
+  * Body:
+    ```json
+    {
+      "message": "Validation Error",
+      "statusCode": 400,
+      "errors": {
+        "name": "Name is required",
+        "due_date": "Date is not valid",
+        "description": "Description must be less than 500 characters"
+      }
+    }
+    ```
+* Error response: Couldn't find a Project with the specified id
 
 * Status Code: 404
 
-Headers:
+    * Headers:
 
-Content-Type: application/json
-Body:
-```json
-{
-  "message": "Spot couldn't be found",
-  "statusCode": 404
-}
-```
+    * Content-Type: application/json
+    * Body:
+      ```json
+      {
+        "message": "Project couldn't be found",
+        "statusCode": 404
+      }
+      ```
+
+
 ### Deletes an existing project
 * Require Authentication: true
 * Request
@@ -151,7 +231,6 @@ Body:
       "statusCode": 404
     }
     ```
-
 
 
 ## Tasks
@@ -363,7 +442,7 @@ Updates information of a task by task id
 
 * Error Response: Couldn't find task with the specified id
   * Status Code: 404
-  * Heasers:
+  * Headers:
     * Content-Type: application/json
   * Body:
 
@@ -409,7 +488,120 @@ Delete an existing task.
 
 
 ## Profile for each user
+### Get a User profile
+Returns a user profile specified by id
+* Require Authentication: true
+* Request
+  * Method: GET
+  * URL: /api/users/:userId
+  * Body: none
 
+* Successful Response: 
+  * Status Code: 200
+  * Headers: 
+    * Content-Type: application/json
+  * Body: 
+    ```json
+    {
+      "users": {
+        "1": {
+            "id": "1",
+            "first_name": "Demo",
+            "last_name": "User",
+            "email": "demouser@aa.io",
+            "role": "lead",
+            "image": "sample.html",
+            "pronouns": "she/her/hers",
+            "department": "RD"
+        }
+      }
+    }
+    ```
+* Error Response: Couldn't find a user with the specified id
+  * Status Code: 404
+  * Headers: 
+    * Content-Type: application/json
+  * Body: 
+    ```json
+    {
+      "message": "User couldn't be found",
+      "statusCode": 404
+    }
+    ```
+
+### Edit a User Profile
+Updates and returns a user profile
+* Require Authentication: true
+* Require Proper Authorization: Profile must belong to the current user
+* Request: 
+  * Method: PUT
+  * URL: /api/users/:userId
+  * Headers: 
+    * Content-Type: application/json
+  * Body: 
+    ```json
+    {
+      "first_name": "Demooo",
+      "last_name": "Userrr",
+      "email": "demouserrr@aa.io",
+      "role": "manager",
+      "image": "sample.html",
+      "pronouns": "she/her/hers",
+      "department": "RD"
+    }
+    ```
+* Successful Response
+  * Status Code: 200
+  * Headers: 
+    * Content-Type: application/json
+  * Body: 
+    ```json
+    {
+      "users": {
+        "1": {
+            "id": "1",
+            "first_name": "Demooo",
+            "last_name": "Userrr",
+            "email": "demouserrr@aa.io",
+            "role": "manager",
+            "image": "sample.html",
+            "pronouns": "she/her/hers",
+            "department": "RD"
+        }
+      }
+    }
+    ```  
+* Error Response: Body Validation Errors
+  * Status Code: 400
+  * Headers: 
+    * Content-Type: application/json
+    * Body: 
+      ```json
+      {
+        "message": "Validation error",
+        "statusCode": 400,
+        "errors": {
+          "first_name": "First name is required",
+          "last_name": "Last name is required",
+          "email": "Email is invalid",
+          "role": "Role is invalid",
+          "image": "Image is invalid",
+          "pronouns": "Pronouns are invalid",
+          "department": "Department is invalid"
+        }
+      }
+      ```
+* Error Response: Couldn't find a user with the specified id
+  * Status Code: 404
+  * Headers: 
+    * Content-Type: application/json
+  * Body: 
+    ```json
+    {
+      "message": "User couldn't be found",
+      "statusCode": 404
+    }
+    ```
 
 ## Workspace
 ### Get Workspace info
