@@ -281,7 +281,6 @@ Returns all the tasks that belong to a project specified by id.
 
     ```json
     {
-      "tasks": {
         "1": {
                 "id": 1,
                 "user_id": 1,
@@ -300,7 +299,6 @@ Returns all the tasks that belong to a project specified by id.
                 "description": "Do Landuary",
                 "complete": false
             }
-      }
     }
     ```
 
@@ -334,7 +332,6 @@ Returns all the tasks that belong to a user specified by id.
 
     ```json
     {
-      "tasks": {
         "1": {
                 "id": 1,
                 "user_id": 1,
@@ -343,7 +340,6 @@ Returns all the tasks that belong to a user specified by id.
                 "description": "Do the thing",
                 "complete": false
             }
-      }
     }
     ```
 
@@ -655,8 +651,8 @@ Returns all the projects by workspace id
             "users": {
                 "1": {
                     "id": "1",
-                    "firstName": "Demo",
-                    "lastName": "User",
+                    "first_name": "Demo",
+                    "last_name": "User",
                     "email": "demouser@aa.io",
                     "role": "lead",
                     "image": "sample.html",
