@@ -454,6 +454,17 @@ Returns all the projects by workspace id
         }
     }
     ```
+## Add a User to a Workspace
+* Request
+  * Method: POST
+  * URL: api/projects/:projectId/tasks
+  * Body:
+
+  ```json
+    {
+      "email": "invited_use1@aa.io"
+    }
+  ```
 
 ## Remove a user from a workspace
 
