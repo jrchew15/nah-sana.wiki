@@ -1,4 +1,4 @@
-## API Documentation
+# API Documentation
 
 ## Projects
 ### Get all projects on a workspace
