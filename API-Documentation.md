@@ -478,6 +478,19 @@ Returns all the projects by workspace id
       "statusCode": 200
     }
     ```
+* Error response: Couldn't find a user with the specified meail
+  * Status Code: 404
+  * Headers:
+    * Content-Type: application/json
+  * Body:
+
+    ```json
+    {
+      "message": "User couldn't be found",
+      "statusCode": 404
+    }
+    ```
+
 ### Remove a user from a workspace
 
 Removes a user from a workspace by workspace id and user id
