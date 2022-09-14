@@ -2,33 +2,34 @@
 {
     "session": {
          "currentUser": {
-            "id": "integer",
-            "firstName": "string",
-            "lastName": "string",
-            "role": "string",
-            "email": "string",
-            "image": "string",
-            "pronouns": "string",
-            "department": "string",
+            "id": 1,
+            "firstName": "John",
+            "lastName": "Doe",
+            "role": "role_name",
+            "email": "jdoe@gmail.com",
+            "image": "image_url.jpg",
+            "pronouns": "they/them/their",
+            "department": "department_name",
             "Workspaces": {
                 "id": {
-                    "id": "integer",
-                    "name": "string"
+                    "id": 1,
+                    "name": "workspace_name"
                 }
             }
         }
     },
     "workspace": {
-        /*current workspace info*/
+        "id": 1,
+        "name": "workspace_name",
     },
     "projects": {
         "id":{
-            "workspace_id":{},
-            "name": {},
-            "status": {},
-            "due_date": {},
-            "description": {},
-            "icon": {}
+            "workspace_id":1,
+            "name": "project_name",
+            "status": "On Track",
+            "due_date": "09/17/2022,
+            "description": "project_description",
+            "icon": "icon_img.jpg"
         }
     },
     "users": {
