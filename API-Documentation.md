@@ -371,6 +371,31 @@ Returns all the tasks that belong to a user specified by id.
     ```
 
 
+### Get details of a task by id
+
+Returns the details of a task by task id
+* Request
+  * Method: Get
+  * URL: api/tasks/:taskId
+  * Body: none
+* Successful Response
+  * Status Code: 200
+  * Headers:
+    * Content-Type: application/json
+  * Body:
+
+    ```json
+      {
+        "id": 1,
+        "user_id": 1,
+        "project_id": 1,
+        "name": "task name",
+        "due_date": "09/17/2022",
+        "description": "task description",
+        "complete": false
+      }
+    ```
+
 ### Create a task
 
 Creates and returns a new task on a project by project id, optionally assigned to a user
