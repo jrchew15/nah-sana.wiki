@@ -35,14 +35,14 @@
     },
     "users": {
         "1": {
-            id: "1",
-            firstName: "Demo",
-            lastName: "User",
-            email: "demouser@aa.io",
-            role: "lead",
-            image: "sample.html",
-            pronouns: "she/her/hers",
-            department: "RD"
+            "id": "1",
+            "firstName": "Demo",
+            "lastName": "User",
+            "email": "demouser@aa.io",
+            "role": "lead",
+            "image": "sample.html",
+            "pronouns": "she/her/hers",
+            "department": "RD"
         }
     },
     "tasks": {
