@@ -34,7 +34,7 @@
         }
     },
     "users": {
-        1: {
+        "1": {
             id: "1",
             firstName: "Demo",
             lastName: "User",
