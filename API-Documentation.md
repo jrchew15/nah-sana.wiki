@@ -360,6 +360,40 @@ Updates information of a task by task id
       }
     ```
 
+### Delete a Task
+
+Delete an existing task.
+
+* Request
+  * Method: DELETE
+  * URL: /api/tasks/:taskId
+  * Body: none
+
+* Successful Response
+  * Status Code: 200
+  * Headers:
+    * Content-Type: application/json
+  * Body:
+    ```json
+    {
+      "message": "Successfully deleted",
+      "statusCode": 200
+    }
+    ```
+* Error response: Couldn't find a task with the specified id
+  * Status Code: 404
+  * Headers:
+    * Content-Type: application/json
+  * Body:
+
+    ```json
+    {
+      "message": "Task couldn't be found",
+      "statusCode": 404
+    }
+    ```
+
+
 ## Profile for each user
 
 
