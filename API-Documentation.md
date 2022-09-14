@@ -154,7 +154,96 @@ Returns all the tasks
     }
     ```
 
+## Create a task
+
+Creates and returns a new task on a project by project id, optionally assigned to a user
+* Request
+  * Method: POST
+  * URL: api/projects/:projectId/tasks
+  * Body:
+
+  ```json
+    {
+        "user_id": 1,
+        "name": "task name",
+        "due_date": "09/17/2022",
+        "description": "task description"
+    }
+  ```
+* Response
+  * Status Code: 201
+  * Headers:
+    * Content-Type: application/json
+  * Body:
+
+    ```json
+      {
+                "id": 1,
+                "user_id": 1,
+                "project_id": 1,
+                "name": "task name",
+                "due_date": "09/17/2022",
+                "description": "task description",
+                "complete": false
+      }
+    ```
+
+## Update a task
+
+Updates information of a task by task id
+* Request
+  * Method: PUT
+  * URL: api/tasks/:taskId
+  * Body:
+
+  ```json
+    {
+        "user_id": 1,
+        "name": "task name",
+        "due_date": "09/17/2022",
+        "description": "task description",
+        "complete": true
+    }
+  ```
+* Response
+  * Status Code: 200
+  * Headers:
+    * Content-Type: application/json
+  * Body:
+
+    ```json
+      {
+                "id": 1,
+                "user_id": 1,
+                "project_id": 1,
+                "name": "task name",
+                "due_date": "09/17/2022",
+                "description": "task description",
+                "complete": true
+      }
+    ```
+
 ## Profile for each user
 
 
 ## Workspace
+
+## Remove a user from a workspace
+
+Removes a user from a workspace by workspace id and user id
+* Request
+  * Method: DELTE
+  * URL: api/workspaces/:workspaceId/users/:userId
+  * Body: none
+
+* Response
+  * Status Code: 201
+  * Headers:
+    * Content-Type: application/json
+  * Body:
+
+    ```json
+      {
+        "message": "Successfully removed user from workspace"
+      }
+    ```
