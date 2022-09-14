@@ -343,7 +343,7 @@ Updates information of a task by task id
         "complete": true
     }
   ```
-* Response
+* Successful Response
   * Status Code: 200
   * Headers:
     * Content-Type: application/json
@@ -360,6 +360,19 @@ Updates information of a task by task id
                 "complete": true
       }
     ```
+
+* Error Response: Couldn't find task with the specified id
+  * Status Code: 404
+  * Heasers:
+    * Content-Type: application/json
+  * Body:
+
+  ```json
+    {
+        "message": "Task couldn't be found",
+        "statusCode": 404
+    }
+  ```
 
 ### Delete a Task
 
@@ -495,11 +508,11 @@ Returns all the projects by workspace id
 
 Removes a user from a workspace by workspace id and user id
 * Request
-  * Method: DELTE
+  * Method: DELETE
   * URL: api/workspaces/:workspaceId/users/:userId
   * Body: none
 
-* Response
+* Successful Response
   * Status Code: 201
   * Headers:
     * Content-Type: application/json
@@ -511,3 +524,28 @@ Removes a user from a workspace by workspace id and user id
         "statusCode": 201
       }
     ```
+* Error Response: Couldn't find Workspace with the specified id
+  * Status Code: 404
+  * Heasers:
+    * Content-Type: application/json
+  * Body:
+
+  ```json
+    {
+        "message": "Workspace couldn't be found",
+        "statusCode": 404
+    }
+  ```
+
+* Error Response: Couldn't find User with the specified id on Workspace
+  * Status Code: 404
+  * Heasers:
+    * Content-Type: application/json
+  * Body:
+
+  ```json
+    {
+        "message": "User couldn't be found",
+        "statusCode": 404
+    }
+  ```
