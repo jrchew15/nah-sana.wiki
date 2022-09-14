@@ -48,16 +48,12 @@ Returns the details of a project specified by its id
 
     ```json
     {
-        "projects": {
-         "id":{
-            "workspace_id":1,
-            "name": "nah-sana",
-            "status": "On Track",
-            "due_date": "2022-09-26",
-            "description": "Create the best application ever, nah-sana!",
-            "icon": "icon url"
-        }
-        }
+      "workspace_id":1,
+      "name": "nah-sana",
+      "status": "On Track",
+      "due_date": "2022-09-26",
+      "description": "Create the best application ever, nah-sana!",
+      "icon": "icon url"
     }
     ```
 * Error response: Couldn't find a Project with the specified id
@@ -102,15 +98,13 @@ Creates and returns a new project
 
     ```json
     {
-         "1":{
-            "id": 1,
-            "workspace_id":1,
-            "name": "New Project",
-            "status": "On Track",
-            "due_date": "2022-09-26",
-            "description": "A new project",
-            "icon": "Image url"
-        }
+      "id": 1,
+      "workspace_id":1,
+      "name": "New Project",
+      "status": "On Track",
+      "due_date": "2022-09-26",
+      "description": "A new project",
+      "icon": "Image url"
     }
     ```
 * Error response: Body validation error
@@ -157,15 +151,13 @@ Updates and returns an existing project
   * Body: 
     ```json
         {
-         "1":{
-            "id": 1,
-            "workspace_id":1,
-            "name": "nah-sana - UPDATED",
-            "status": "On Hold",
-            "due_date": "2022-09-26",
-            "description": "Create the best application ever, nah-sana! UPDATED",
-            "icon": "icon url"
-          }
+          "id": 1,
+          "workspace_id":1,
+          "name": "nah-sana - UPDATED",
+          "status": "On Hold",
+          "due_date": "2022-09-26",
+          "description": "Create the best application ever, nah-sana! UPDATED",
+          "icon": "icon url"
         }
     ```
 * Error response: Body validation error
@@ -418,13 +410,13 @@ Creates and returns a new task on a project by project id, optionally assigned t
 
     ```json
       {
-                "id": 1,
-                "user_id": 1,
-                "project_id": 1,
-                "name": "task name",
-                "due_date": "09/17/2022",
-                "description": "task description",
-                "complete": false
+         "id": 1,
+         "user_id": 1,
+         "project_id": 1,
+         "name": "task name",
+         "due_date": "09/17/2022",
+         "description": "task description",
+         "complete": false
       }
     ```
 
@@ -453,13 +445,13 @@ Updates information of a task by task id
 
     ```json
       {
-                "id": 1,
-                "user_id": 1,
-                "project_id": 1,
-                "name": "task name",
-                "due_date": "09/17/2022",
-                "description": "task description",
-                "complete": true
+        "id": 1,
+        "user_id": 1,
+        "project_id": 1,
+        "name": "task name",
+        "due_date": "09/17/2022",
+        "description": "task description",
+        "complete": true
       }
     ```
 
@@ -526,18 +518,14 @@ Returns a user profile specified by id
   * Body: 
     ```json
     {
-      "users": {
-        "1": {
-            "id": "1",
-            "first_name": "Demo",
-            "last_name": "User",
-            "email": "demouser@aa.io",
-            "role": "lead",
-            "image": "sample.html",
-            "pronouns": "she/her/hers",
-            "department": "RD"
-        }
-      }
+      "id": "1",
+      "first_name": "Demo",
+      "last_name": "User",
+      "email": "demouser@aa.io",
+      "role": "lead",
+      "image": "sample.html",
+      "pronouns": "she/her/hers",
+      "department": "RD"
     }
     ```
 * Error Response: Couldn't find a user with the specified id
@@ -580,18 +568,14 @@ Updates and returns a user profile
   * Body: 
     ```json
     {
-      "users": {
-        "1": {
-            "id": "1",
-            "first_name": "Demooo",
-            "last_name": "Userrr",
-            "email": "demouserrr@aa.io",
-            "role": "manager",
-            "image": "sample.html",
-            "pronouns": "she/her/hers",
-            "department": "RD"
-        }
-      }
+      "id": "1",
+      "first_name": "Demooo",
+      "last_name": "Userrr",
+      "email": "demouserrr@aa.io",
+      "role": "manager",
+      "image": "sample.html",
+      "pronouns": "she/her/hers",
+      "department": "RD"
     }
     ```  
 * Error Response: Body Validation Errors
