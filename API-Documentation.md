@@ -256,6 +256,62 @@ Updates information of a task by task id
 
 
 ## Workspace
+## Get Workspace info
+Returns all the projects by workspace id
+* Require Authentication: true
+* Request
+  * Method: GET
+  * URL: api/workspaces/:workspaceId
+  * Body: none
+* Successful Response
+  * Status Code: 200
+  * Headers:
+    * Content-Type: application/json
+  * Body:
+
+    ```json
+    {
+        "Workspace":{
+            "workspace": {
+                "id": 1,
+                "name": "workspace_name",
+                },
+            "projects": {
+                "id":{
+                    "id": 1,
+                    "workspace_id":1,
+                    "name": "Projects",
+                    "status": {},
+                    "due_date": {},
+                    "description": {},
+                    "icon": {}
+                    }
+                },
+            "tasks": {
+                "taskId": {
+                    "id": 1,
+                    "user_id": 1,
+                    "project_id": 1,
+                    "due_date": "09/17/2022",
+                    "description": "Do the thing",
+                    "complete": false
+                    }
+                },
+            "users": {
+                "1": {
+                    "id": "1",
+                    "firstName": "Demo",
+                    "lastName": "User",
+                    "email": "demouser@aa.io",
+                    "role": "lead",
+                    "image": "sample.html",
+                    "pronouns": "she/her/hers",
+                    "department": "RD"
+                    }
+                },
+        }
+    }
+    ```
 
 ## Remove a user from a workspace
 
