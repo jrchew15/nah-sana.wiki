@@ -87,11 +87,11 @@ Creates and returns a new project
   * Body: 
   ```json
     {
-      "name": "Projects",
-      "status": null,
-      "due_date": {},
-      "description": {},
-      "icon": {}
+      "name": "New Project",
+      "status": "On Track",
+      "due_date": "2022-09-26",
+      "description": "A new project",
+      "icon": "Image url"
     }
   ```
 * Successful Response
@@ -105,11 +105,11 @@ Creates and returns a new project
          "1":{
             "id": 1,
             "workspace_id":1,
-            "name": "Projects",
-            "status": {},
-            "due_date": {},
-            "description": {},
-            "icon": {}
+            "name": "New Project",
+            "status": "On Track",
+            "due_date": "2022-09-26",
+            "description": "A new project",
+            "icon": "Image url"
         }
     }
     ```
