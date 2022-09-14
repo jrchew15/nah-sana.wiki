@@ -11,7 +11,7 @@
             "pronouns": "they/them/their",
             "department": "department_name",
             "Workspaces": {
-                "id": {
+                "1": {
                     "id": 1,
                     "name": "workspace_name"
                 }
@@ -23,7 +23,8 @@
         "name": "workspace_name",
     },
     "projects": {
-        "id":{
+        "1":{
+            "id":1
             "workspace_id":1,
             "name": "project_name",
             "status": "On Track",
@@ -36,7 +37,7 @@
         /*this workspace's users info*/
     },
     "tasks": {
-        "id": {
+        "1": {
             "id": 1,
             "user_id": 1,
             "project_id": 1,
