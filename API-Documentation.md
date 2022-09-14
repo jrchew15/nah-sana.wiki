@@ -292,7 +292,7 @@ Returns all the tasks that belong to a user specified by id.
     ```
 
 
-## Create a task
+### Create a task
 
 Creates and returns a new task on a project by project id, optionally assigned to a user
 * Request
@@ -326,7 +326,7 @@ Creates and returns a new task on a project by project id, optionally assigned t
       }
     ```
 
-## Update a task
+### Update a task
 
 Updates information of a task by task id
 * Request
@@ -399,7 +399,7 @@ Delete an existing task.
 
 
 ## Workspace
-## Get Workspace info
+### Get Workspace info
 Returns all the projects by workspace id
 * Require Authentication: true
 * Request
@@ -455,7 +455,7 @@ Returns all the projects by workspace id
         }
     }
     ```
-## Add a User to a Workspace
+### Add a User to a Workspace
 * Request
   * Method: POST
   * URL: api/projects/:projectId/tasks
@@ -478,7 +478,7 @@ Returns all the projects by workspace id
       "statusCode": 200
     }
     ```
-## Remove a user from a workspace
+### Remove a user from a workspace
 
 Removes a user from a workspace by workspace id and user id
 * Request
