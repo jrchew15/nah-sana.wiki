@@ -7,7 +7,14 @@
         /*current workspace info*/
     },
     "projects": {
-        /*this workspace's projects info*/
+        "id":{
+            "workspace_id":{},
+            "name": {},
+            "status": {},
+            "due_date": {},
+            "description": {},
+            "icon": {}
+        }
     },
     "users": {
         /*this workspace's users info*/
