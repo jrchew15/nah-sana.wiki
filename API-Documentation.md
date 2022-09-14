@@ -257,7 +257,7 @@ Updates information of a task by task id
 
 ## Workspace
 ## Get Workspace info
-Returns all the projects by workspace id
+Returns a workspace by workspace its id
 * Require Authentication: true
 * Request
   * Method: GET
