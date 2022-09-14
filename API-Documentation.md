@@ -494,6 +494,7 @@ Removes a user from a workspace by workspace id and user id
 
     ```json
       {
-        "message": "Successfully removed user from workspace"
+        "message": "Successfully removed user from workspace",
+        "statusCode": 201
       }
     ```
