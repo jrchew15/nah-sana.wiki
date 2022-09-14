@@ -1,11 +1,12 @@
 ```
 table Users {
   id integer [pk]
-  firstName string
-  lastName string
+  first_name string
+  last_name string
   role string
   email string
-  image string [null]
+  hashed_password string
+  image string
   pronouns string
   department string
 }
@@ -13,6 +14,7 @@ table Users {
 table Projects {
   id integer [pk]
   workspace_id integer [ref: > Workspaces.id]
+  owner_id integer [ref: > Users.id]
   name string
   status string
   due_date date
@@ -24,6 +26,7 @@ table Tasks {
   id integer [pk]
   user_id integer [ref: > Users.id]
   project_id integer [ref: > Projects.id]
+  name string
   due_date date
   description string
   complete boolean
@@ -31,7 +34,7 @@ table Tasks {
 
 table Workspaces {
   id integer [pk]
-  name string [not null]
+  name string
 }
 
 table user_projects {
