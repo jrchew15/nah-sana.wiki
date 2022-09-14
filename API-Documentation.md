@@ -31,7 +31,7 @@ Returns all the projects by workspace id
     }
     ```
 
-## Get details of a project from an id
+### Get details of a project from an id
 
 Returns the details of a project specified by its id
 * Require Authentication: true
@@ -74,7 +74,7 @@ Body:
 }
 ```
 
-## Create a Project
+### Create a Project
 
 Creates and returns a new project
 * Require Authentication: true
@@ -122,7 +122,7 @@ Body:
   "statusCode": 404
 }
 ```
-## Deletes an existing project
+### Deletes an existing project
 * Require Authentication: true
 * Request
   * Method: DELETE
