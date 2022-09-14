@@ -1,5 +1,131 @@
 ## API Documentation
 
+## Projects
+## Get all projects on a workspace
+
+Returns all the projects by workspace id
+* Require Authentication: true
+* Request
+  * Method: GET
+  * URL: api/workspaces/:workspaceId/projects
+  * Body: none
+* Successful Response
+  * Status Code: 200
+  * Headers:
+    * Content-Type: application/json
+  * Body:
+
+    ```json
+      {
+        "projects": {
+          "id":{
+            "id": 1,
+            "workspace_id":1,
+            "name": "Projects",
+            "status": {},
+            "due_date": {},
+            "description": {},
+            "icon": {}
+          }
+        }
+    }
+    ```
+
+## Get details of a project from an id
+
+Returns the details of a project specified by its id
+* Require Authentication: true
+* Request
+  * Method: GET
+  * URL: api/projects/:projectId
+  * Body: none
+* Successful Response
+  * Status Code: 200
+  * Headers:
+    * Content-Type: application/json
+  * Body:
+
+    ```json
+    {
+        "projects": {
+         "id":{
+            "workspace_id":1,
+            "name": "Projects",
+            "status": {},
+            "due_date": {},
+            "description": {},
+            "icon": {}
+        }
+        }
+    }
+    ```
+* Error response: Couldn't find a Spot with the specified id
+
+* Status Code: 404
+
+Headers:
+
+Content-Type: application/json
+Body:
+```json
+{
+  "message": "Spot couldn't be found",
+  "statusCode": 404
+}
+```
+
+## Create a Project
+
+Creates and returns a new project
+* Require Authentication: true
+* Request
+  * Method: POST
+  * URL: api/projects
+  * Body: 
+  ```json
+            "name": "Projects",
+            "status": null,
+            "due_date": {},
+            "description": {},
+            "icon": {}
+  ```
+* Successful Response
+  * Status Code: 201
+  * Headers:
+    * Content-Type: application/json
+  * Body:
+
+    ```json
+    {
+         "1":{
+            "id": 1,
+            "workspace_id":1,
+            "name": "Projects",
+            "status": {},
+            "due_date": {},
+            "description": {},
+            "icon": {}
+        }
+    }
+    ```
+* Error response: Couldn't find a Spot with the specified id
+
+* Status Code: 404
+
+Headers:
+
+Content-Type: application/json
+Body:
+```json
+{
+  "message": "Spot couldn't be found",
+  "statusCode": 404
+}
+```
+
+
+
+## Tasks
 ## Get all tasks 
 
 Returns all the tasks 
@@ -27,3 +153,8 @@ Returns all the tasks
         }
     }
     ```
+
+## Profile for each user
+
+
+## Workspace
