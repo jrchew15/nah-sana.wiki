@@ -1,7 +1,7 @@
 ## API Documentation
 
 ## Projects
-## Get all projects on a workspace
+### Get all projects on a workspace
 
 Returns all the projects by workspace id
 * Require Authentication: true
