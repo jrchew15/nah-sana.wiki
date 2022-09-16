@@ -24,7 +24,10 @@ Project Table
 | description  | string     |             |
 | icon         | string     |             |
 
-
+Workspace Table
+| Column          | Data Types | Details     |
+| id              | integer    | primary key |
+| name            | string     |             |
 
 ```
 table Users {
