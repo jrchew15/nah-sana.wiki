@@ -3,11 +3,11 @@
 ** Users Table **
 | Column          | Data Types | Details     |
 | id              | integer    | primary key |
-| first_name      | string     |             |
-| last_name       | string     |             |
+| first_name      | string     | not null    |
+| last_name       | string     | not null    |
 | role            | string     |             |
-| hashed_password | string     |             |
-| image           | string     |             |
+| hashed_password | string     | not null    |
+| image           | string     | not null    |
 | pronouns        | string     |             |
 | department      | string     |             |
 
