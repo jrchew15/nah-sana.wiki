@@ -30,7 +30,7 @@
 | id          | integer    | primary key |
 | project_id  | integer    | foreign key |
 | user_id     | integer    | foreign key |
-| name        | string     |             |
+| name        | string     | not null    |
 | due_date    | date       |             |
 | description | string     |             |
 | complete    | boolean    |             |
@@ -40,7 +40,7 @@
 ** Workspace Table **
 | Column          | Data Types | Details     |
 | id              | integer    | primary key |
-| name            | string     |             |
+| name            | string     | not null    |
 
 ** User Project Table **
 
@@ -53,13 +53,12 @@
 
 ** User Workspaces Table **
 | Column          | Data Types | Details     |
-|-----------------|------------|-------------|
 | id              | integer    | primary key |
 | workspace_id    | integer    | foreign key |
 | user_id integer | integer    | foreign key |
-workspace_id references workspace table
-user_id references user table
+*workspace_id references workspace table
+*user_id references user table
 
-** ------------------------------------------------ **
+
 
 
