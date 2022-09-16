@@ -61,55 +61,5 @@ workspace_id references workspace table
 user_id references user table
 
 ** ------------------------------------------------ **
-```
-table Users {
-  id integer [pk]
-  first_name string
-  last_name string
-  role string
-  email string
-  hashed_password string
-  image string
-  pronouns string
-  department string
-}
 
-table Projects {
-  id integer [pk]
-  workspace_id integer [ref: > Workspaces.id]
-  owner_id integer [ref: > Users.id]
-  name string
-  status string
-  due_date date
-  description string
-  icon string
-}
-
-table Tasks {
-  id integer [pk]
-  user_id integer [ref: > Users.id]
-  project_id integer [ref: > Projects.id]
-  name string
-  due_date date
-  description string
-  complete boolean
-}
-
-table Workspaces {
-  id integer [pk]
-  name string
-}
-
-table user_projects {
-  id integer [pk]
-  user_id integer [ref: > Users.id]
-  project_id integer [ref: > Projects.id]
-}
-
-table user_workspaces {
-  id integer [pk]
-  workspace_id integer [ref: > Workspaces.id]
-  user_id integer [ref: > Users.id]
-}
-```
 
