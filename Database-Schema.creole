@@ -30,6 +30,11 @@ Workspace Table
 | id              | integer    | primary key |
 | name            | string     |             |
 
+| Column          | Data Types | Details     |
+| id              | integer    | primary key |
+| user_id         | integer    |             |
+| project_id      | integer    |             |
+
 ```
 table Users {
   id integer [pk]
