@@ -46,11 +46,19 @@
 
 | Column          | Data Types | Details     |
 | id              | integer    | primary key |
-| user_id         | integer    |             |
-| project_id      | integer    |             |
+| user_id         | integer    | foreign key |
+| project_id      | integer    | foreign key |
 *user_id references user table
 *project_id references project table
 
+User Workspaces Table
+| Column          | Data Types | Details     |
+|-----------------|------------|-------------|
+| id              | integer    | primary key |
+| workspace_id    | integer    | foreign key |
+| user_id integer | integer    | foreign key |
+workspace_id references workspace table
+user_id references user table
 ```
 table Users {
   id integer [pk]
