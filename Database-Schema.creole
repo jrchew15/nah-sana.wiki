@@ -59,6 +59,8 @@ User Workspaces Table
 | user_id integer | integer    | foreign key |
 workspace_id references workspace table
 user_id references user table
+
+** ------------------------------------------------ **
 ```
 table Users {
   id integer [pk]
