@@ -2,7 +2,6 @@
 
 ## Users Table
 | Column          | Data Types | Details     |
-|-----------------|------------|-------------|
 | id              | integer    | primary key |
 | first_name      | string     |             |
 | last_name       | string     |             |
