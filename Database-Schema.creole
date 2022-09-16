@@ -48,6 +48,8 @@ User Project Table
 | id              | integer    | primary key |
 | user_id         | integer    |             |
 | project_id      | integer    |             |
+*user_id references user table
+*project_id references project table
 
 ```
 table Users {
