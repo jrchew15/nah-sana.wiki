@@ -6,6 +6,7 @@
 | first_name      | string     | not null    |
 | last_name       | string     | not null    |
 | role            | string     |             |
+| email           | string     | not null    |
 | hashed_password | string     | not null    |
 | image           | string     | not null    |
 | pronouns        | string     |             |
