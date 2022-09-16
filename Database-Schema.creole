@@ -1,4 +1,5 @@
 {{https://github.com/jrchew15/nah-sana/blob/dev/nah_sana_db_scheme.png?raw=true|database schema}}
+
 ## Users Table
 | Column          | Data Types | Details     |
 |-----------------|------------|-------------|
