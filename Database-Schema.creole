@@ -17,7 +17,7 @@
 | id           | integer    | primary key |
 | workspace_id | integer    | foreign key |
 | owner_id     | integer    | foreign key |
-| name         | string     |             |
+| name         | string     | not null    |
 | status       | string     |             |
 | due_date     | date       |             |
 | description  | string     |             |
