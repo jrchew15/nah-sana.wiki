@@ -1,6 +1,6 @@
 {{https://github.com/jrchew15/nah-sana/blob/dev/nah_sana_db_scheme.png?raw=true|database schema}}
 
-Users Table
+# Users Table
 | Column          | Data Types | Details     |
 | id              | integer    | primary key |
 | first_name      | string     |             |
@@ -12,7 +12,7 @@ Users Table
 | department      | string     |             |
 
 
-Project Table
+# Project Table
 | Column       | Data Types | Details     |
 | id           | integer    | primary key |
 | workspace_id | integer    | foreign key |
@@ -25,7 +25,19 @@ Project Table
 *workspace_id references workspaces table
 *owner_id references users table
 
-Workspace Table
+# Task Table
+| Column      | Data Types | Details     |
+| id          | integer    | primary key |
+| project_id  | integer    | foreign key |
+| user_id     | integer    | foreign key |
+| name        | string     |             |
+| due_date    | date       |             |
+| description | string     |             |
+| complete    | boolean    |             |
+*project_id references projects table
+*user_id references users table
+
+# Workspace Table
 | Column          | Data Types | Details     |
 | id              | integer    | primary key |
 | name            | string     |             |
