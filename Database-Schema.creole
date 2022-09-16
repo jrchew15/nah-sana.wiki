@@ -12,6 +12,17 @@ Users Table
 | department      | string     |             |
 
 
+Project Table
+| Column       | Data Types | Details     |
+|--------------|------------|-------------|
+| id           | integer    | primary key |
+| workspace_id | integer    | foreign key |
+| owner_id     | integer    | foreign key |
+| name         | string     |             |
+| status       | string     |             |
+| due_date     | date       |             |
+| description  | string     |             |
+| icon         | string     |             |
 
 
 
