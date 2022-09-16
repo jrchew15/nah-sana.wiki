@@ -30,6 +30,8 @@ Workspace Table
 | id              | integer    | primary key |
 | name            | string     |             |
 
+User Project Table
+
 | Column          | Data Types | Details     |
 | id              | integer    | primary key |
 | user_id         | integer    |             |
