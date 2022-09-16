@@ -1,4 +1,25 @@
 {{https://github.com/jrchew15/nah-sana/blob/dev/nah_sana_db_scheme.png?raw=true|database schema}}
+## Users Table
+| Column          | Data Types | Details     |
+|-----------------|------------|-------------|
+| id              | integer    | primary key |
+| first_name      | string     |             |
+| last_name       | string     |             |
+| role            | string     |             |
+| hashed_password | string     |             |
+| image           | string     |             |
+| pronouns        | string     |             |
+| department      | string     |             |
+
+
+
+
+
+
+
+
+
+
 ```
 table Users {
   id integer [pk]
