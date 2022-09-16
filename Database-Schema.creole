@@ -15,7 +15,6 @@ Users Table
 
 
 
-
 ```
 table Users {
   id integer [pk]
