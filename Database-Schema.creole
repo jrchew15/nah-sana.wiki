@@ -51,7 +51,7 @@
 *user_id references user table
 *project_id references project table
 
-User Workspaces Table
+** User Workspaces Table **
 | Column          | Data Types | Details     |
 |-----------------|------------|-------------|
 | id              | integer    | primary key |
