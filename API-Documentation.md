@@ -688,7 +688,7 @@ Returns all the projects by workspace id
       "statusCode": 200
     }
     ```
-* Error response: Couldn't find a user with the specified meail
+* Error response: Couldn't find a user with the specified email
   * Status Code: 404
   * Headers:
     * Content-Type: application/json
@@ -700,6 +700,42 @@ Returns all the projects by workspace id
       "statusCode": 404
     }
     ```
+
+### Add users to a workspace
+
+Adds any number of users to a workspace when they are invited by another user
+* Request
+  * Method: POST
+  * URL: api/workspaces/:workspaceId/users
+  * Body: 
+    ```json
+      {
+        users: [ ...userIds ]
+      }
+    ```
+
+* Successful Response
+  * Status Code: 201
+  * Headers:
+    * Content-Type: application/json
+  * Body: 
+    ```json
+      {
+        "users": [ ...allUserIds ]
+      }
+    ```
+* Error Response: Couldn't find Workspace with the specified id
+  * Status Code: 404
+  * Heasers:
+    * Content-Type: application/json
+  * Body:
+
+  ```json
+    {
+        "message": "Workspace couldn't be found",
+        "statusCode": 404
+    }
+  ```
 
 ### Remove a user from a workspace
 
@@ -743,6 +779,42 @@ Removes a user from a workspace by workspace id and user id
   ```json
     {
         "message": "User couldn't be found",
+        "statusCode": 404
+    }
+  ```
+
+### Add a user to a project
+
+Adds a user to a project when they are invited by another user
+* Request
+  * Method: POST
+  * URL: api/projects/:projectId/users
+  * Body: 
+    ```json
+      {
+        usersId: 1
+      }
+    ```
+
+* Successful Response
+  * Status Code: 201
+  * Headers:
+    * Content-Type: application/json
+  * Body: 
+    ```json
+      {
+        "users": [ ...allUserIds ]
+      }
+    ```
+* Error Response: Couldn't find Project with the specified id
+  * Status Code: 404
+  * Heasers:
+    * Content-Type: application/json
+  * Body:
+
+  ```json
+    {
+        "message": "Project couldn't be found",
         "statusCode": 404
     }
   ```
