@@ -393,6 +393,7 @@ Creates and returns a new task on a project by project id, optionally assigned t
   ```json
     {
         "user_id": 1,
+        "project_id": 1,
         "name": "task name",
         "due_date": "09/17/2022",
         "description": "task description"
