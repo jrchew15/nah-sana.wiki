@@ -153,7 +153,7 @@ Updates and returns an existing project
     ```json
         {
           "id": 1,
-          "workspace_id":1,
+          "workspaceId":1,
           "name": "nah-sana - UPDATED",
           "status": "On Hold",
           "dueDate": "2022-09-26",
