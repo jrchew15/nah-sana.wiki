@@ -18,7 +18,7 @@ Returns all the projects by workspace id
     ```json
       {
         "projects": {
-          "id":{
+          1:{
             "id": 1,
             "workspaceId":1,
             "name": "nah-sana",
