@@ -20,10 +20,10 @@ Returns all the projects by workspace id
         "projects": {
           "id":{
             "id": 1,
-            "workspace_id":1,
+            "workspaceId":1,
             "name": "nah-sana",
             "status": "On Track",
-            "due_date": "2022-09-26",
+            "dueDate": "2022-09-26",
             "description": "Create the best application ever, nah-sana!",
             "icon": "icon url"
           }
@@ -48,10 +48,11 @@ Returns the details of a project specified by its id
 
     ```json
     {
-      "workspace_id":1,
+      "id":1,
+      "workspaceId":1,
       "name": "nah-sana",
       "status": "On Track",
-      "due_date": "2022-09-26",
+      "dueDate": "2022-09-26",
       "description": "Create the best application ever, nah-sana!",
       "icon": "icon url"
     }
@@ -99,10 +100,10 @@ Creates and returns a new project
     ```json
     {
       "id": 1,
-      "workspace_id":1,
+      "workspaceId":1,
       "name": "New Project",
       "status": "On Track",
-      "due_date": "2022-09-26",
+      "dueDate": "2022-09-26",
       "description": "A new project",
       "icon": "Image url"
     }
@@ -120,7 +121,7 @@ Creates and returns a new project
       "statusCode": 400,
       "errors": {
         "name": "Name is required",
-        "due_date": "Date is not valid",
+        "dueDate": "Date is not valid",
         "description": "Description must be less than 500 characters"
       }
     }
@@ -139,7 +140,7 @@ Updates and returns an existing project
     {
       "name": "nah-sana - UPDATED",
       "status": "On Hold",
-      "due_date": "2022-09-26",
+      "dueDate": "2022-09-26",
       "description": "Create the best application ever, nah-sana! UPDATED",
       "icon": "icon url"
     }
@@ -155,7 +156,7 @@ Updates and returns an existing project
           "workspace_id":1,
           "name": "nah-sana - UPDATED",
           "status": "On Hold",
-          "due_date": "2022-09-26",
+          "dueDate": "2022-09-26",
           "description": "Create the best application ever, nah-sana! UPDATED",
           "icon": "icon url"
         }
@@ -173,7 +174,7 @@ Updates and returns an existing project
       "statusCode": 400,
       "errors": {
         "name": "Name is required",
-        "due_date": "Date is not valid",
+        "dueDate": "Date is not valid",
         "description": "Description must be less than 500 characters"
       }
     }
@@ -244,19 +245,19 @@ Returns all the tasks
       {
          "1": {
                 "id": 1,
-                "user_id": 1,
-                "project_id": 1,
+                "userId": 1,
+                "projectId": 1,
                 "name": "do this",
-                "due_date": "09/17/2022",
+                "dueDate": "09/17/2022",
                 "description": "Do the thing",
                 "complete": false
             },
          "2": {
                 "id": 2,
-                "user_id": 2,
-                "project_id": 1,
+                "userId": 2,
+                "projectId": 1,
                 "name": "do this",
-                "due_date": "09/17/2022",
+                "dueDate": "09/17/2022",
                 "description": "Do Landuary",
                 "complete": false
             }
@@ -283,19 +284,19 @@ Returns all the tasks that belong to a project specified by id.
     {
         "1": {
                 "id": 1,
-                "user_id": 1,
-                "project_id": 1,
+                "userId": 1,
+                "projectId": 1,
                 "name": "do this",
-                "due_date": "09/17/2022",
+                "dueDate": "09/17/2022",
                 "description": "Do the thing",
                 "complete": false
             },
         "2": {
                 "id": 2,
-                "user_id": 2,
-                "project_id": 1,
+                "userId": 2,
+                "projectId": 1,
                 "name": "do this",
-                "due_date": "09/17/2022",
+                "dueDate": "09/17/2022",
                 "description": "Do Landuary",
                 "complete": false
             }
@@ -334,9 +335,9 @@ Returns all the tasks that belong to a user specified by id.
     {
         "1": {
                 "id": 1,
-                "user_id": 1,
-                "project_id": 1,
-                "due_date": "09/17/2022",
+                "userId": 1,
+                "projectId": 1,
+                "dueDate": "09/17/2022",
                 "description": "Do the thing",
                 "complete": false
             }
@@ -373,10 +374,10 @@ Returns the details of a task by task id
     ```json
       {
         "id": 1,
-        "user_id": 1,
-        "project_id": 1,
+        "userId": 1,
+        "projectId": 1,
         "name": "task name",
-        "due_date": "09/17/2022",
+        "dueDate": "09/17/2022",
         "description": "task description",
         "complete": false
       }
@@ -392,10 +393,10 @@ Creates and returns a new task on a project by project id, optionally assigned t
 
   ```json
     {
-        "user_id": 1,
-        "project_id": 1,
+        "userId": 1,
+        "projectId": 1,
         "name": "task name",
-        "due_date": "09/17/2022",
+        "dueDate": "09/17/2022",
         "description": "task description"
     }
   ```
@@ -408,10 +409,10 @@ Creates and returns a new task on a project by project id, optionally assigned t
     ```json
       {
          "id": 1,
-         "user_id": 1,
-         "project_id": 1,
+         "userId": 1,
+         "projectId": 1,
          "name": "task name",
-         "due_date": "09/17/2022",
+         "dueDate": "09/17/2022",
          "description": "task description",
          "complete": false
       }
@@ -427,9 +428,9 @@ Updates information of a task by task id
 
   ```json
     {
-        "user_id": 1,
+        "userId": 1,
         "name": "task name",
-        "due_date": "09/17/2022",
+        "dueDate": "09/17/2022",
         "description": "task description",
         "complete": true
     }
@@ -443,10 +444,10 @@ Updates information of a task by task id
     ```json
       {
         "id": 1,
-        "user_id": 1,
-        "project_id": 1,
+        "userId": 1,
+        "projectId": 1,
         "name": "task name",
-        "due_date": "09/17/2022",
+        "dueDate": "09/17/2022",
         "description": "task description",
         "complete": true
       }
@@ -516,8 +517,8 @@ Returns a user profile specified by id
     ```json
     {
       "id": "1",
-      "first_name": "Demo",
-      "last_name": "User",
+      "firstName": "Demo",
+      "lastName": "User",
       "email": "demouser@aa.io",
       "role": "lead",
       "image": "sample.html",
@@ -549,8 +550,8 @@ Updates and returns a user profile
   * Body: 
     ```json
     {
-      "first_name": "Demooo",
-      "last_name": "Userrr",
+      "firstName": "Demooo",
+      "lastName": "Userrr",
       "email": "demouserrr@aa.io",
       "role": "manager",
       "image": "sample.html",
@@ -566,8 +567,8 @@ Updates and returns a user profile
     ```json
     {
       "id": "1",
-      "first_name": "Demooo",
-      "last_name": "Userrr",
+      "firstName": "Demooo",
+      "lastName": "Userrr",
       "email": "demouserrr@aa.io",
       "role": "manager",
       "image": "sample.html",
@@ -585,8 +586,8 @@ Updates and returns a user profile
         "message": "Validation error",
         "statusCode": 400,
         "errors": {
-          "first_name": "First name is required",
-          "last_name": "Last name is required",
+          "firstName": "First name is required",
+          "lastName": "Last name is required",
           "email": "Email is invalid",
           "role": "Role is invalid",
           "image": "Image is invalid",
@@ -631,10 +632,10 @@ Returns all the projects by workspace id
             "projects": {
                 "id":{
                     "id": 1,
-                    "workspace_id":1,
+                    "workspaceId":1,
                     "name": "Projects",
                     "status": {},
-                    "due_date": {},
+                    "dueDate": {},
                     "description": {},
                     "icon": {}
                     }
@@ -642,9 +643,9 @@ Returns all the projects by workspace id
             "tasks": {
                 "taskId": {
                     "id": 1,
-                    "user_id": 1,
-                    "project_id": 1,
-                    "due_date": "09/17/2022",
+                    "userId": 1,
+                    "projectId": 1,
+                    "dueDate": "09/17/2022",
                     "description": "Do the thing",
                     "complete": false
                     }
@@ -652,8 +653,8 @@ Returns all the projects by workspace id
             "users": {
                 "1": {
                     "id": "1",
-                    "first_name": "Demo",
-                    "last_name": "User",
+                    "firstName": "Demo",
+                    "lastName": "User",
                     "email": "demouser@aa.io",
                     "role": "lead",
                     "image": "sample.html",
