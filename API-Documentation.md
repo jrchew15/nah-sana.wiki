@@ -316,13 +316,13 @@ Returns all the tasks that belong to a project specified by id.
     }
     ```
 
-### Get all tasks by a user's id who is in the same workspace as current user
+### Get all tasks by a user's id on a workspace
 
 Returns all the tasks that belong to a user specified by id.
 
 * Request
   * Method: GET
-  * URL: /api/users/:userId/tasks
+  * URL: /api/workspaces/:workspaceId/users/:userId/tasks
   * Body: none
 
 * Successful Response
@@ -701,42 +701,6 @@ Returns all the projects by workspace id
     }
     ```
 
-### Add users to a workspace
-
-Adds any number of users to a workspace when they are invited by another user
-* Request
-  * Method: POST
-  * URL: api/workspaces/:workspaceId/users
-  * Body: 
-    ```json
-      {
-        users: [ ...userIds ]
-      }
-    ```
-
-* Successful Response
-  * Status Code: 201
-  * Headers:
-    * Content-Type: application/json
-  * Body: 
-    ```json
-      {
-        "users": [ ...allUserIds ]
-      }
-    ```
-* Error Response: Couldn't find Workspace with the specified id
-  * Status Code: 404
-  * Heasers:
-    * Content-Type: application/json
-  * Body:
-
-  ```json
-    {
-        "message": "Workspace couldn't be found",
-        "statusCode": 404
-    }
-  ```
-
 ### Remove a user from a workspace
 
 Removes a user from a workspace by workspace id and user id
@@ -792,7 +756,7 @@ Adds a user to a project when they are invited by another user
   * Body: 
     ```json
       {
-        usersId: 1
+        "usersId": 1
       }
     ```
 
@@ -803,7 +767,7 @@ Adds a user to a project when they are invited by another user
   * Body: 
     ```json
       {
-        "users": [ ...allUserIds ]
+        "users": [ "...allUserIds" ]
       }
     ```
 * Error Response: Couldn't find Project with the specified id
