@@ -86,7 +86,7 @@ Creates and returns a new project
     {
       "name": "New Project",
       "status": "On Track",
-      "due_date": "2022-09-26",
+      "dueDate": "2022-09-26",
       "description": "A new project",
       "icon": "Image url"
     }
