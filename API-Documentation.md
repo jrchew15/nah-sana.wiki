@@ -746,3 +746,49 @@ Removes a user from a workspace by workspace id and user id
         "statusCode": 404
     }
   ```
+
+### Remove a user from a project
+
+Removes a user from a workspace by workspace id and user id
+* Request
+  * Method: DELETE
+  * URL: api/projects/:projectId/users/:userId
+  * Body: none
+
+* Successful Response
+  * Status Code: 201
+  * Headers:
+    * Content-Type: application/json
+  * Body:
+
+    ```json
+      {
+        "message": "Successfully removed user from project",
+        "statusCode": 201
+      }
+    ```
+* Error Response: Couldn't find Project with the specified id
+  * Status Code: 404
+  * Heasers:
+    * Content-Type: application/json
+  * Body:
+
+  ```json
+    {
+        "message": "Project couldn't be found",
+        "statusCode": 404
+    }
+  ```
+
+* Error Response: Couldn't find User with the specified id on Project
+  * Status Code: 404
+  * Heasers:
+    * Content-Type: application/json
+  * Body:
+
+  ```json
+    {
+        "message": "User couldn't be found",
+        "statusCode": 404
+    }
+  ```
